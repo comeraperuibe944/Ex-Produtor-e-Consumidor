@@ -1,0 +1,6 @@
+# Ignora todos os arquivos .class (arquivos compilados do Java)
+*.class
+
+# Ignora arquivos de backup do editor nano
+*~
+
